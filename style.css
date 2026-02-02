@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+header{
+    background-color: black;
+}
+
+header#cabecalho h1 {
+    display: flex;
+    justify-content: center;
+    padding-top: 15px;
+    color: #ffffff;
+    margin-bottom: 0px;
+}
+
+header#cabecalho nav {
+    display:flex;
+    justify-content: left;
+    margin-left: 50px;
+    font-family: sans-serif;
+    
+}
+
+header#cabecalho ul {
+    display: flex;
+    margin-top: 0px;
+    
+
+}
+
+header#cabecalho li {
+    margin: 10px;
+    background-color: rgb(115, 255, 0);
+    border-radius: 12px;
+    padding: 8px;
+}
+
+header#cabecalho li:hover {
+    background-color: blue;
+}
+
+header#cabecalho a {
+    color:#ffffff;
+    font-weight: bold;
+}
+
+section#sobre {
+    padding: 15px;
+    margin: 15px;
+}
+
+section#sobre p {
+    margin-top: 20px;
+    width: 40%;
+    text-align: justify;
+}
+
+section#habilidades h2 {
+    margin-top: 10px;
+    margin-left: 20px;
+    padding: 8px;
+}
+
+section#habilidades div {
+    display: flex;
+    margin-top: 15px;
+}
+
+section#habilidades ul {
+    margin-left: 30px;
+}
+
+section#habilidades li {
+    background-color: rgb(115, 255, 0);
+    color: #ffffff;
+    font-weight: bold;
+    margin: 10px;
+    width: 300px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+section#projeto h2 {
+    margin: 30px;
+}
+
+section#projeto p {
+    margin: 50px;
+    font-size: 25px;
+
+}
+
+footer#contato {
+    background-color: black;
+    color: #ffffff;
+    padding: 30px;
+}
+
+footer#contato p {
+    text-align: center;
+    margin: 10px;
+}
